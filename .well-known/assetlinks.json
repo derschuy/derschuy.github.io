@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.reelmates.mobile",
+      "sha256_cert_fingerprints": [
+        "03:41:C1:8A:F5:36:71:3E:4B:65:63:6E:C2:33:15:52:4B:A0:91:A9:95:D8:6A:9F:D0:7B:80:6D:D0:E2:04:81"
+      ]
+    }
+  }
+]
