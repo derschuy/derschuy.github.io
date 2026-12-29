@@ -1,0 +1,16 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "WU249WMC6F.app.reelmates.mobile"
+        ],
+        "components": [
+          {
+            "/": "/reelmates-join/"
+          }
+        ]
+      }
+    ]
+  }
+}
